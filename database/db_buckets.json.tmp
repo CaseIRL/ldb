@@ -1,0 +1,24 @@
+{
+    "saved_at": 1796520955,
+    "next_id": 3,
+    "rows": [
+        {
+            "id": 1,
+            "max_players": 48,
+            "name": "main_world",
+            "weather_types": [
+                "CLEAR",
+                "RAIN",
+                "FOGGY"
+            ]
+        },
+        {
+            "id": 2,
+            "max_players": 16,
+            "name": "arena",
+            "weather_types": [
+                "EXTRASUNNY"
+            ]
+        }
+    ]
+}

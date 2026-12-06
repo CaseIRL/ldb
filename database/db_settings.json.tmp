@@ -1,0 +1,21 @@
+{
+    "saved_at": 1796520955,
+    "next_id": 4,
+    "rows": [
+        {
+            "value": 48,
+            "key": "max_players",
+            "id": 1
+        },
+        {
+            "value": true,
+            "key": "pvp_enabled",
+            "id": 2
+        },
+        {
+            "value": "CLEAR",
+            "key": "default_weather",
+            "id": 3
+        }
+    ]
+}
