@@ -1,6 +1,6 @@
 # ldb
 
-Single file, JSON based database for FiveM (server side) with a chained `SELECT / FROM / WHERE` syntax. One JSON file per table, cached in memory, auto saved with verified writes and rolling backups.
+Single file, JSON based database for CFX Platforms (server side) with a chained `SELECT / FROM / WHERE` syntax. One JSON file per table, cached in memory, auto saved with verified writes and rolling backups.
 
 **Good for:** settings, routing bucket config, safezones and world data, whitelists, shop and job configs, small tables staff edit.
 
